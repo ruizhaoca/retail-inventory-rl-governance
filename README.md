@@ -135,7 +135,8 @@ is used in every evaluation plot and table.
 |-- docs/
 |   `-- failure_analysis.md
 |-- reports/
-|   `-- business_memo.md
+|   |-- business_memo.md
+|   `-- business_memo.pdf
 |-- src/inventory_rl/
 |   |-- config.py               # Parameters and stress scenarios
 |   |-- environment.py          # MDP and reward accounting
